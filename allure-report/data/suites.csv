@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","40111","client App login","","2026-05-06","broken","2026-05-06","","client_app.spec.js","",""
+"","2179","@API client App login","","2026-05-06","passed","2026-05-06","","WebAPIResponses.spec.js","",""
+"","34044","child window handling","","2026-05-06","passed","2026-05-06","","UIBasicstest.spec.js","",""
+"","41267","client App login","","2026-05-06","passed","2026-05-06","","clientappotherway.spec.js","",""
